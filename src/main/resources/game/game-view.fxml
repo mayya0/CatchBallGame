@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.control.Label?>
+
+<Pane fx:id="gamePane" prefWidth="800" prefHeight="600"
+      xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="game.GameController"
+      onMouseClicked="#handlePaneClick">
+
+    <Label fx:id="scoreLabel" layoutX="10" layoutY="10" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+    <Label fx:id="statusLabel" layoutX="10" layoutY="35" style="-fx-font-size: 14px;"/>
+
+    <Circle fx:id="ball" radius="30" fill="red" onMouseClicked="#handleBallClick"/>
+
+</Pane>
